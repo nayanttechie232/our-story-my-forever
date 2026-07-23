@@ -1,0 +1,7 @@
+node_modules/
+.npm-cache/
+dist/
+outputs/
+work/
+.env
+.env.local

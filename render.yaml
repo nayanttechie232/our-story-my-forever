@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: our-story-my-forever-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run server
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGODB_URI
+        sync: false
